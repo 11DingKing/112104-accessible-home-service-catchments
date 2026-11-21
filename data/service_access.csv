@@ -1,0 +1,7 @@
+service,client_group,mode,max_outbound,max_round_trip,return_required
+visit,general,walk,28,70,0
+visit,priority,walk,23,65,0
+visit,mobility,step_free,28,55,1
+equipment,general,van,22,56,1
+equipment,priority,van,22,50,1
+equipment,mobility,step_free,28,55,1

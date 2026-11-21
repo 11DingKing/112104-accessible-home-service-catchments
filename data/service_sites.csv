@@ -1,0 +1,11 @@
+slot,site,node,owner,band,duration,capacity,service,state
+W1,西坡站,G12,西坡,weekday,120,16,visit,active
+W2,西坡站,G12,西坡,weekend,120,12,visit,active
+W3,西坡站,G12,西坡,weekday,120,10,equipment,active
+E1,路东站,G52,路东,weekday,130,17,visit,active
+E2,路东站,G52,路东,weekday,120,10,equipment,active
+E3,路东站,G52,路东,weekend,120,13,visit,active
+S1,站南站,G34,站南,weekday,120,9,visit,active
+S2,站南站,G34,站南,weekend,100,9,equipment,active
+P1,东岸拟站,G40,路东,weekday,90,12,equipment,proposed
+P2,南口拟站,G33,站南,weekend,120,12,visit,proposed

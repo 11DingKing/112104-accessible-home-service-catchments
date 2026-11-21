@@ -1,0 +1,7 @@
+street,service,band,client_group,min_fraction
+西坡,visit,weekday,priority,0.35
+西坡,visit,weekend,mobility,0.20
+站南,visit,weekday,priority,0.40
+路东,visit,weekday,priority,0.40
+路东,visit,weekend,general,0.35
+站南,equipment,weekend,mobility,0.20

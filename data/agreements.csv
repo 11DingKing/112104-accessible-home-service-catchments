@@ -1,0 +1,7 @@
+offer,slot,from_street,to_street,units,starts,status
+A1,W1,西坡,站南,8,2026-10-01,confirmed
+A2,W1,西坡,路东,8,2026-10-01,proposed
+A3,E3,路东,站南,7,2026-10-01,proposed
+A4,S1,站南,路东,7,2026-10-01,proposed
+A5,E1,路东,站南,7,2026-10-01,proposed
+A6,P2,站南,路东,7,2026-10-01,proposed

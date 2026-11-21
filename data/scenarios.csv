@@ -1,0 +1,6 @@
+scenario,on_date,band,closed_bridges,active_proposed,considered_offers
+NOW,2026-09-20,weekday,,,
+WEEKEND,2026-10-01,weekend,,P2,A3|A6
+BRIDGE1,2026-10-01,weekday,bridge1,P1,A1|A2|A4|A5
+BRIDGE2,2026-10-01,weekend,bridge2,P2,A3|A6
+OPEN,2026-10-01,weekday,,P1,A1|A2|A4|A5
